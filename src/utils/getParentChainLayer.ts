@@ -2,6 +2,7 @@ import {
   mainnet,
   sepolia,
   holesky,
+  neuraTestnet,
   nitroTestnodeL1,
   arbitrumOne,
   arbitrumNova,
@@ -20,6 +21,7 @@ export function getParentChainLayer(parentChainId: ParentChainId): 1 | 2 {
     // testnet L1
     case sepolia.id:
     case holesky.id:
+    case neuraTestnet.id:
     // local nitro-testnode L1
     case nitroTestnodeL1.id:
       return 1;

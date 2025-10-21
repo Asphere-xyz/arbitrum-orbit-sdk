@@ -9,6 +9,7 @@ import {
   base,
   sepolia,
   holesky,
+  neuraTestnet,
   arbitrumSepolia,
   baseSepolia,
   nitroTestnodeL1,
@@ -50,6 +51,7 @@ const earliestRollupCreatorDeploymentBlockNumber = {
   // testnet L1
   [sepolia.id]: 4741823n,
   [holesky.id]: 1118493n,
+  [neuraTestnet.id]: 5362947n,
   // testnet L2
   [arbitrumSepolia.id]: 654628n,
   [baseSepolia.id]: 10606961n,

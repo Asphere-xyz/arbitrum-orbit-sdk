@@ -59,6 +59,28 @@ const nitroTestnodeL3 = defineChain({
   testnet: true,
 });
 
+const neuraTestnet = defineChain({
+  id: 267,
+  network: 'Neura testnet',
+  name: 'neura-testnet',
+  nativeCurrency: { name: 'Ankr', symbol: 'ANKR', decimals: 18 },
+  rpcUrls: {
+    default: {
+      http: ['https://rpc.ankr.com/neura_testnet'],
+    },
+    public: {
+      http: ['https://rpc.ankr.com/neura_testnet'],
+    },
+  },
+  blockExplorers: {
+    default: {
+      name: "Blockscout",
+      url: "https://testnet-blockscout.infra.neuraprotocol.io/",
+    }
+  },
+  testnet: true,
+})
+
 export const chains = [
   // mainnet L1
   mainnet,
@@ -69,6 +91,7 @@ export const chains = [
   // testnet L1
   sepolia,
   holesky,
+  neuraTestnet,
   // testnet L2
   arbitrumSepolia,
   baseSepolia,
@@ -88,6 +111,7 @@ export {
   // testnet L1
   sepolia,
   holesky,
+  neuraTestnet,
   // testnet L2
   arbitrumSepolia,
   baseSepolia,

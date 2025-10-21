@@ -12,6 +12,7 @@ export function parentChainIsMainnet(parentChainId: ParentChainId): boolean {
 
     case chains.sepolia.id:
     case chains.holesky.id:
+    case chains.neuraTestnet.id:
     case chains.arbitrumSepolia.id:
     case chains.baseSepolia.id:
     case chains.nitroTestnodeL1.id:

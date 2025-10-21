@@ -15,6 +15,7 @@ import {
 } from '@avail-project/avail-orbit-sdk';
 import { sanitizePrivateKey, generateChainId, getParentChainLayer } from '@avail-project/avail-orbit-sdk/utils';
 import { config } from 'dotenv';
+import { neuraTestnet } from '@avail-project/avail-orbit-sdk/chains';
 config();
 
 function getRpcUrl(chain: Chain) {
@@ -61,7 +62,7 @@ const validatorPrivateKey = withFallbackPrivateKey(process.env.VALIDATOR_PRIVATE
 const validator = privateKeyToAccount(validatorPrivateKey).address;
 
 // set the parent chain and create a public client for it
-const parentChain = arbitrumSepolia;
+const parentChain = neuraTestnet;
 const parentChainPublicClient = createPublicClient({
     chain: parentChain,
     transport: http(process.env.PARENT_CHAIN_RPC),

@@ -5,6 +5,7 @@ import {
   base,
   sepolia,
   holesky,
+  neuraTestnet,
   arbitrumSepolia,
   baseSepolia,
   nitroTestnodeL1,
@@ -20,6 +21,7 @@ export function createRollupGetMaxDataSize(parentChainId: ParentChainId): bigint
     // testnet L1
     case sepolia.id:
     case holesky.id:
+    case neuraTestnet.id:
     // local nitro-testnode L1
     case nitroTestnodeL1.id:
       return BigInt(117_964);

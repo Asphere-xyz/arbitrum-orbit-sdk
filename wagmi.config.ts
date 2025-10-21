@@ -11,6 +11,7 @@ import {
   base,
   sepolia,
   holesky,
+  neuraTestnet,
   arbitrumSepolia,
   baseSepolia,
   nitroTestnodeL1,
@@ -152,6 +153,7 @@ const contracts: ContractConfig[] = [
       // testnet L1
       [sepolia.id]: '0xfb774ea8a92ae528a596c8d90cbcf1bdbc4cee79',
       [holesky.id]: '0x03c70F125Df471E4fd0515ca38504edFE6900F19',
+      [neuraTestnet.id]: '0x4Ba1276dCf09598cbaccF9d5860B477dDDf309e2',
       // testnet L2
       [arbitrumSepolia.id]: '0xE917553b67f630C3982236B6A1d7844B1021B909',
       [baseSepolia.id]: '0x66667c90de1E169e705F248614c72076aA1a2240',
